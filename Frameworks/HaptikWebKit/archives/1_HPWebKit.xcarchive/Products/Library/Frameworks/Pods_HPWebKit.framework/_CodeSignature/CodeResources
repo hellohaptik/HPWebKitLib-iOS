@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		M6oyVhiIUgb6dAzDr3OnDAYjGSI=
+		NzqQq6VQAba8jbUZKRBTgvsXGIA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -21,10 +21,6 @@
 	<dict>
 		<key>Headers/Pods-HPWebKit-umbrella.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TBVWTHwKoJ6U6OyBvEnRSeKQEtA=
-			</data>
 			<key>hash2</key>
 			<data>
 			glfodCJTJlHrvbKwCNg8zV/Vkul80eMjPf3qcdhbZj0=
@@ -32,10 +28,6 @@
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			hWKAw41qFnkNbh6k5UFzB2+qUEg=
-			</data>
 			<key>hash2</key>
 			<data>
 			G7JlMRzLfRzU/xG/eg2wDoOloDHaPt95m6AG/Rfh7J0=

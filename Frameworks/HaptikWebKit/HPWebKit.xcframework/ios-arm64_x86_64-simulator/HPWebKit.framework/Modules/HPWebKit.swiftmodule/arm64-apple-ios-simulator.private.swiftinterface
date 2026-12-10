@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.0 effective-5.10 (swiftlang-6.0.0.9.10 clang-1600.0.26.2)
-// swift-module-flags: -target arm64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name HPWebKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HPWebKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
 import Foundation
 @_exported import HPWebKit
 import Network
@@ -61,7 +61,9 @@ public func debPrint(_ object: Any)
     get
   }
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  #if compiler(>=5.3) && $NonescapableTypes
   @_Concurrency.MainActor @preconcurrency @objc override dynamic open func hitTest(_ point: CoreFoundation.CGPoint, with event: UIKit.UIEvent?) -> UIKit.UIView?
+  #endif
   @_Concurrency.MainActor @preconcurrency open var titleLabel: UIKit.UILabel {
     get
     set
@@ -69,8 +71,12 @@ public func debPrint(_ object: Any)
   @_Concurrency.MainActor @preconcurrency open var subtitleLabel: UIKit.UILabel?
   @_Concurrency.MainActor @preconcurrency open class func show(_ title: Swift.String, animated: Swift.Bool = true, duration: Swift.Double = 1.0) -> HPWebKit.HPSpinner
   @_Concurrency.MainActor @preconcurrency open class func showWithDelay(_ delay: Swift.Double, title: Swift.String, animated: Swift.Bool = true, duration: Swift.Double = 1.0) -> HPWebKit.HPSpinner
+  #if compiler(>=5.3) && $NonescapableTypes
   @_Concurrency.MainActor @preconcurrency open class func hide(_ completion: (() -> Swift.Void)? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @_Concurrency.MainActor @preconcurrency open class func setTitleFont(_ font: UIKit.UIFont?)
+  #endif
   @_Concurrency.MainActor @preconcurrency open var title: Swift.String {
     get
     set
@@ -83,10 +89,16 @@ public func debPrint(_ object: Any)
     get
     set
   }
-  @_Concurrency.MainActor @preconcurrency open func addTapHandler(_ tap: @escaping (() -> ()), subtitle subtitleText: Swift.String? = nil)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency open func addTapHandler(_ tap: @escaping () -> (), subtitle subtitleText: Swift.String? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @_Concurrency.MainActor @preconcurrency @objc override dynamic open func touchesBegan(_ touches: Swift.Set<UIKit.UITouch>, with event: UIKit.UIEvent?)
+  #endif
   @_Concurrency.MainActor @preconcurrency open func clearTapHandler()
+  #if compiler(>=5.3) && $NonescapableTypes
   @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
+  #endif
   @objc @_Concurrency.MainActor @preconcurrency open func updateFrame()
   @_Concurrency.MainActor @preconcurrency @objc override dynamic open func layoutSubviews()
   @objc deinit
@@ -98,7 +110,9 @@ public func debPrint(_ object: Any)
   @objc deinit
 }
 extension UIKit.UIColor {
+  #if compiler(>=5.3) && $NonescapableTypes
   convenience public init?(hex: Swift.String)
+  #endif
 }
 @objc public protocol HPExternalEvent {
   @objc func HPKitDidLoad()
@@ -111,7 +125,9 @@ extension UIKit.UIColor {
   case complete
   case failed
   case closed
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -130,8 +146,12 @@ extension UIKit.UIColor {
   @objc public func setup()
   @available(*, unavailable, message: "From Version 1.5.0 and onward, this method is unsupported. It is recommended to use the customCss parameter within the HPCustomBuilder.")
   @objc public func setBusinessCSS(url: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func loadGuestConversation(launchController: UIKit.UIViewController, customData: [Swift.String : Swift.String]?) throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func loadConversation(launchController: UIKit.UIViewController, attributes: HPWebKit.HPAttributesBuilder, customData: [Swift.String : Swift.String]?, customSettings: HPWebKit.HPCustomBuilder = HPCustomBuilder.build { _ in}) throws
+  #endif
   @objc public func setDeviceToken(deviceToken: Foundation.Data)
   @objc public func changeLanguage(languageCode: Swift.String, hidden: Swift.Bool = false)
   @objc public func renewSignupToken(token: Swift.String)
@@ -139,12 +159,15 @@ extension UIKit.UIColor {
   @objc public func updateUserData(data: [Swift.String : Any])
   @objc public func setLaunchMessage(message: Swift.String, hidden: Swift.Bool, skipMessage: Swift.Bool = false, hideWelcomeMessage: Swift.Bool = false)
   @objc public func clearLaunchMessage()
+  @objc public func setBanner(banner: [Swift.String : Any])
   @objc public func getHPKitStatus() -> HPWebKit.HPstate
   @objc public func canHandleNotificationWith(UserInfo userInfo: [Swift.AnyHashable : Any]) -> Swift.Bool
   @available(*, unavailable, renamed: "logout")
   @objc public func clearConversation()
   @objc public func logout()
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public func clean(navController: UIKit.UINavigationController?)
+  #endif
   @objc public func details()
   @objc deinit
 }
@@ -152,7 +175,9 @@ extension UIKit.UIColor {
   case unavailable = 0
   case unready
   case ready
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get

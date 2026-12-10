@@ -2,6 +2,14 @@
 
 This project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [1.9.0]
+
+### Enhancements
+- Add `HPKit.sharedSDK.setBanner(banner:)` to show a customizable banner above (default) or below the chat header
+  - Can be called at any time, including while the chat is open; pass an empty dictionary to hide the banner
+  - A tap opens the banner `link` like other chat links (respects `handleLink`) and sends `HAPTIK_BANNER_CLICKED` to `HPKitEvent(data:)`
+  - The banner is cleared on `logout()`
+
 ## [1.8.3]
 
 ### Enhancements

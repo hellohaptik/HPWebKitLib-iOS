@@ -6,11 +6,11 @@
 	<dict>
 		<key>HPWebController.nib</key>
 		<data>
-		fTypmzKMA+Nx7TXCmfMQKqTWoIw=
+		wvbxL+2Q1IG7FpEn8lB30Kxwbs8=
 		</data>
 		<key>Headers/HPWebKit-Swift.h</key>
 		<data>
-		XrJwbDQ1F5P9ZykgDyX+8Xb1HFo=
+		Me9EFHF0uOXaPM2vS8az9Ip62/k=
 		</data>
 		<key>Headers/HPWebKit.h</key>
 		<data>
@@ -18,47 +18,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		l5dRhaQZahJ3UiT6XbSPQ9C8GtI=
+		8k+s+57O7u0B1j/dWI6L5E86UI0=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		jV8xKfrtq5/b9bqJ5YOyCdhS6gc=
+		xF/cQA1ZunNPsWmX+TjcQPIpzho=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		bdPCZCzbhta80MV2lksnj/0+eJ0=
+		6KoO4xZK/1g57GK+8tpDT1vfu0I=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0D/hrpKNwqwoMXIRF59H5A2v/IM=
+		P4TR+8l9xe5va1Lh3EdiqVsoUbM=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		bdPCZCzbhta80MV2lksnj/0+eJ0=
+		6KoO4xZK/1g57GK+8tpDT1vfu0I=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		o4uisuaI78P3y/2o3LdyfWGnNrI=
+		phmVzmh+dwWruo/i8OFPF/APOfU=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		jV8xKfrtq5/b9bqJ5YOyCdhS6gc=
+		xF/cQA1ZunNPsWmX+TjcQPIpzho=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		xQv9X09cWmGCY0qlE8Ce21XXV0c=
+		hNoKhTdr0loy1OchNOBiLzKLmR4=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		74F8VmyRFCV0K86tNXpNLA1WvZc=
+		OuCXuT2naQJxYUCShtPPmQMyO9k=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		xQv9X09cWmGCY0qlE8Ce21XXV0c=
+		hNoKhTdr0loy1OchNOBiLzKLmR4=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		1eJ5LyNRgq+1WWi5E5Meb0aXo7w=
+		L4TALkZXX9wVB6cD5iDBc5l0pZ8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>XDK-Staging.plist</key>
 		<data>
-		I8bP3NCqxAOBk1YqPWYKEgUTyMU=
+		c9vWtz0exviFzkQXt9RMmjqbke4=
 		</data>
 		<key>lottie-player.js</key>
 		<data>
@@ -83,14 +83,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MJ4+kuacWDVH9TZ69jSh6bZ4G2NVWtLSY3pecExwsL4=
+			lrD3ubE0BdMeQmGGXBqemajA6Ee0iOG4YfO5uzX8GNI=
 			</data>
 		</dict>
 		<key>Headers/HPWebKit-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9UJXPoNbtoMq5YlmIJpWzkBNkqiixi3Tq9TV+cb5bxA=
+			//SoNk1e2cuIn6tNLsBlqEG61PdRlnCMW5tUVoxHaBw=
 			</data>
 		</dict>
 		<key>Headers/HPWebKit.h</key>
@@ -104,70 +104,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1mKC/YnQVkDYdm+/OhMk9aiXHzxUN0hBbMgJGaRkry0=
+			GzeDSCcmY8DmpLxVBNdJWcaZKI/DIdMoDpsNjS/e3xk=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BPrq/wm/j01WOy34Ov0f8oN38RmNbzEJXi4W+ci4FQk=
+			mRHGpyLNwBXemo9yI2Y0QF/fXJX7gzY0Lulou07vQQM=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yhrV9v7GaSR8Hzlc8UoVBZqon6UsytcSHFoGqZfukxA=
+			K/8MONOX+gHMDoPHSGT6Uywd8U7ra8123oC3WbT2ayw=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BPrq/wm/j01WOy34Ov0f8oN38RmNbzEJXi4W+ci4FQk=
+			mRHGpyLNwBXemo9yI2Y0QF/fXJX7gzY0Lulou07vQQM=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tX7l1Pm2iHX934UzNRQf71aIsEkAAGhgktWEKW0/Liw=
+			76wv/RSZn5kKFP7a3ktdKji0oJZs6ejf5LWjouAH2TI=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1mKC/YnQVkDYdm+/OhMk9aiXHzxUN0hBbMgJGaRkry0=
+			GzeDSCcmY8DmpLxVBNdJWcaZKI/DIdMoDpsNjS/e3xk=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zYEtYcSP6rp8sw1FlzRroEv/zS93qxUr/mUKZbwxCF8=
+			SMLJrceXHifn6QbAMxtpXBywInRpbjdBNPM/j1vdzvA=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DS/ML5GQdLDXBzRUxGrKxiBIiAjl2ML+ZnPE3R1mW9E=
+			DVSza/hV0Ql6BLCgTNk6laxJ2qdhmShbuWLLNHPJuok=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zYEtYcSP6rp8sw1FlzRroEv/zS93qxUr/mUKZbwxCF8=
+			SMLJrceXHifn6QbAMxtpXBywInRpbjdBNPM/j1vdzvA=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+NxefJlG5OiVJtC5B+AKelJlBeaiHHJdk0KfsM/Yygs=
+			00lGJO5rjojwwipqISL7lYHhvE65f2pmCfj7rt0WFf8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -188,7 +188,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d843lS3Ap331HBhnt5GKmTB8ky6xTIdPDpC1x6LU51A=
+			NyDY/1krXv448gy9Ksf36wjzADwzmw37IpWs6SkXsNk=
 			</data>
 		</dict>
 		<key>lottie-player.js</key>
