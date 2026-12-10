@@ -6,11 +6,11 @@
 	<dict>
 		<key>HPWebController.nib</key>
 		<data>
-		fTypmzKMA+Nx7TXCmfMQKqTWoIw=
+		wvbxL+2Q1IG7FpEn8lB30Kxwbs8=
 		</data>
 		<key>Headers/HPWebKit-Swift.h</key>
 		<data>
-		lSe4D6zXfMgVvSG6AiUidjGQvXw=
+		1lXnQoxp+D+QusCkEhBoFRlFCTg=
 		</data>
 		<key>Headers/HPWebKit.h</key>
 		<data>
@@ -18,27 +18,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		9vvjHE6OhZPdDo1ncz6O6JPf5Fg=
+		KgQJx7k+t2c+2Bm9v2Cf/drnrxc=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		jV8xKfrtq5/b9bqJ5YOyCdhS6gc=
+		xF/cQA1ZunNPsWmX+TjcQPIpzho=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		X0jP/RoKh80kbVQnGN0j0d9jlGM=
+		IwtRSFXdRiQj/S32LOCdAGQR30w=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		utIrGLd70eGHhIesmLWN3tYTu+w=
+		K9bDq53JaQsbdSQSkNAV98ExlXw=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		X0jP/RoKh80kbVQnGN0j0d9jlGM=
+		IwtRSFXdRiQj/S32LOCdAGQR30w=
 		</data>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		OLFTwW0OVKLnQdb3vtAMIu7/1c0=
+		CzW29V5dIA2fL8FFwyGnnPBXE9A=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>XDK-Staging.plist</key>
 		<data>
-		I8bP3NCqxAOBk1YqPWYKEgUTyMU=
+		c9vWtz0exviFzkQXt9RMmjqbke4=
 		</data>
 		<key>lottie-player.js</key>
 		<data>
@@ -63,14 +63,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MJ4+kuacWDVH9TZ69jSh6bZ4G2NVWtLSY3pecExwsL4=
+			lrD3ubE0BdMeQmGGXBqemajA6Ee0iOG4YfO5uzX8GNI=
 			</data>
 		</dict>
 		<key>Headers/HPWebKit-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			V0dRjjsoGKkZSTrGsG4Vyecp5rqzs3K31+bFKKqFyMc=
+			HHxPTsp7PWBughdtthyxmAbqEvDt1tjlerL9ARokfpo=
 			</data>
 		</dict>
 		<key>Headers/HPWebKit.h</key>
@@ -84,35 +84,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1mKC/YnQVkDYdm+/OhMk9aiXHzxUN0hBbMgJGaRkry0=
+			GzeDSCcmY8DmpLxVBNdJWcaZKI/DIdMoDpsNjS/e3xk=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BMttMKDzVfGvpkCzQpPEp4B7ovo1HcFpDGzOab2+GAA=
+			AebXwqENCFoz1o/TwgBVw1LQ6XkvBisMRpmp8eBjk+w=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wUVH/6CHr4kI60ySLXz4hOBB6HqDI5m3hVeL8SqZVcQ=
+			uedZDVOeNEPzJg7ohJCnFLa/dWm4zb2+q0VmG704TB8=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BMttMKDzVfGvpkCzQpPEp4B7ovo1HcFpDGzOab2+GAA=
+			AebXwqENCFoz1o/TwgBVw1LQ6XkvBisMRpmp8eBjk+w=
 			</data>
 		</dict>
 		<key>Modules/HPWebKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			W1i9NfFQhAqrDQgUVpWM6fWmMnSuVKcN7jB1/lYX4rk=
+			iwMu6WtblktXSuybjRs8xjYs4CcVNUjVd1+9vYlN5zY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d843lS3Ap331HBhnt5GKmTB8ky6xTIdPDpC1x6LU51A=
+			NyDY/1krXv448gy9Ksf36wjzADwzmw37IpWs6SkXsNk=
 			</data>
 		</dict>
 		<key>lottie-player.js</key>
